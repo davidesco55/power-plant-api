@@ -1,0 +1,12 @@
+
+# Python cache
+__pycache__/
+
+# Git
+.git/
+.gitignore
+
+# Other
+.env
+.idea/
+.vscode/
